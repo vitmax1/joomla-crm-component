@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+    <name>COM_CRM</name>
+    <creationDate>2026-02</creationDate>
+    <author>AI Developer</author>
+    <version>1.0.0</version>
+    <description>CRM Stages with AI-driven constraints</description>
+    <namespace path="src">Joomla\Component\Crm\Site</namespace>
+    
+    <files folder="site">
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+
+    <install>
+        <sql>
+            <file driver="mysql">install.sql</file>
+        </sql>
+    </install>
+</extension>

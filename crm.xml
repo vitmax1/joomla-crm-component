@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+    <name>com_crm</name>
+    <version>1.0.0</version>
+    <description>CRM Project</description>
+    <files>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+    <administration>
+        <menu>CRM</menu>
+    </administration>
+</extension>
